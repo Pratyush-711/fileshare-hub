@@ -1,4 +1,3 @@
-
 import React, { useState, useRef, useEffect } from 'react';
 import { FiBell, FiSearch, FiCommand, FiLogOut, FiUser, FiSettings } from 'react-icons/fi';
 import { useNavigate } from 'react-router-dom';

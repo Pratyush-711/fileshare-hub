@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { FiX, FiDownload, FiShare2, FiMaximize2, FiExternalLink } from 'react-icons/fi';
 import { FileItem, FileType } from '../types';

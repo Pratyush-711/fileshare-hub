@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { FiX, FiCheckCircle, FiLoader } from 'react-icons/fi';
 import { useApp } from '../context/AppContext';

@@ -49,8 +49,8 @@ export const ADMIN_NAVIGATION = [
 
 export const MOCK_USER = {
   id: 'u-1',
-  name: 'Alex Rivera',
-  email: 'alex@fileshare.io',
+  name: 'Pratyush Manivansh',
+  email: 'pratyushmanivansh711@gmail.com',
   avatar: 'https://picsum.photos/seed/alex/200',
   role: UserRole.OWNER,
   storageUsed: 12.4 * 1024 * 1024 * 1024, // 12.4 GB

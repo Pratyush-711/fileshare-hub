@@ -1,4 +1,3 @@
-
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { FileItem, User, AuditLog, FileType } from '../types';
 import { MOCK_USER, MOCK_FILES } from '../constants';
